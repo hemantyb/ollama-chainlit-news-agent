@@ -17,7 +17,7 @@ This project uses Ollama and Chainlit to create a simple news agent. You provide
 
 1.  **Clone the repository:**
     ```bash
-    git clone <your-repository-url>
+    git clone https://github.com/hemantyb/ollama-chainlit-news-agent
     cd ollama-chainlit-news
     ```
 
